@@ -1754,6 +1754,8 @@ static driver_t g_drivers[] = {
 	NULL,                                    // onChannelChanged
 	NULL,                                    // onHassDiscovery
 	false,                                   // loaded
+	},
+#endif	
 	//{ "", NULL, NULL, NULL, NULL, NULL, NULL, NULL, false },
 };
 
