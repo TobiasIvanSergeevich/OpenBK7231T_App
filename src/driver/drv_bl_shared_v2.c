@@ -881,8 +881,8 @@ void BLv2_ProcessUpdateEnergy(int meter, float energyWAp, float energyWRp, float
 			}
 #endif
 #if ENABLED_MONTH_ENERGY
-			if (blv2_energy_meter.energy_meter_data[meter].actual_month != tc.month) {
-				while (blv2_energy_meter.energy_meter_data[meter].actual_month != tc.month) {
+			if (blv2_energy_meter.energy_meter_data[meter].actual_month != (tc.month-1)) {
+				while (blv2_energy_meter.energy_meter_data[meter].actual_month != (tc.month-1)) {
 					blv2_energy_meter.energy_meter_data[meter].month_energy[blv2_energy_meter.energy_meter_data[meter].actual_month].WA_Import_Total = sensdataset->sensors[OBK_CONSUMPTION_WAImp_TOTAL].lastReading;
 					blv2_energy_meter.energy_meter_data[meter].month_energy[blv2_energy_meter.energy_meter_data[meter].actual_month].WA_Export_Total = sensdataset->sensors[OBK_CONSUMPTION_WAExp_TOTAL].lastReading;
 #if ENABLED_TARIFED_ENERGY
