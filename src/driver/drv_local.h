@@ -206,7 +206,7 @@ void Batt_StopDriver();
 
 void BKPartitions_Init();
 void BKPartitions_QuickFrame();
- 
+
 void Shift_Init();
 void Shift_OnEverySecond();
 void Shift_OnChannelChanged(int ch, int value);
@@ -379,6 +379,11 @@ void TinyIR_NEC_RunFrame();
 void DRV_ESPHome_API_Init();
 void DRV_ESPHome_API_Deinit();
 void DRV_ESPHome_API_OnEverySecond();
+
+void IR_Proxy_Init();
+void IR_Proxy_Deinit();
+void IR_Proxy_RunFrame();
+void IR_Proxy_HA_Discovery(const char* topic);
 
 void ATMS_Init();
 void ATMS_StopDriver();
