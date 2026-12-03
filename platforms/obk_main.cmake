@@ -152,6 +152,7 @@ set(OBKM_SRC
 	${OBK_SRCS}driver/drv_test.c
 	${OBK_SRCS}driver/drv_test_drivers.c
 	${OBK_SRCS}driver/drv_textScroller.c
+	${OBK_SRCS}driver/drv_termostat.c
 	${OBK_SRCS}driver/drv_tinyir_nec.c
 	${OBK_SRCS}driver/drv_tm1637.c
 	${OBK_SRCS}driver/drv_tm1638.c
